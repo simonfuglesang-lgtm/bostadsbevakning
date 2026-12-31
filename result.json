@@ -1,11 +1,24 @@
 {
-  "last_run": "2026-12-30T14:48:47.359873Z",
+  "last_run": "2026-12-31T14:59:00.643883Z",
   "sent_ids": [
     307126,
+    312073,
+    312072,
     302057,
     302138,
     306795,
     306143
   ],
-  "new_items": []
+  "new_items": [
+    {
+      "AnnonsId": 312073,
+      "Titel": "Sankt Göransgatan 84, Kungsholmen",
+      "Länk": "https://bostad.stockholm.se/bostad/202622600/"
+    },
+    {
+      "AnnonsId": 312072,
+      "Titel": "Sankt Göransgatan 84, Kungsholmen",
+      "Länk": "https://bostad.stockholm.se/bostad/202622596/"
+    }
+  ]
 }
